@@ -159,7 +159,7 @@
             "DescID": "0x479BB7F7"
         },
         "Name": "Pigskin",
-        "Desc": "User receives only 50% of the damage from attacks. (Doesn't affect attacks that deal % based damage)"
+        "Desc": "User receives only 50% of the damage from attacks. (Ignored by crit attacks.)"
     },
     {
         "IDs": {
@@ -429,7 +429,7 @@
             "DescID": "0x3DE5EB6E"
         },
         "Name": "Blazing Spirit",
-        "Desc": "Grants Tier 2 STR and SPR Inspirit buff when ally is defeated."
+        "Desc": "Grants Tier 2 STR and SPR Inspirit buff for 15 turns when ally is defeated."
     },
     {
         "IDs": {
@@ -474,7 +474,7 @@
             "DescID": "0x88AC2D0E"
         },
         "Name": "Soft Skin",
-        "Desc": "User receives Tier 2 DEF Inspirit buff when dealt critical damage."
+        "Desc": "User receives Tier 5 DEF Inspirit buff when dealt critical damage."
     },
     {
         "IDs": {
@@ -780,7 +780,7 @@
             "DescID": "0x3DE5EB6E"
         },
         "Name": "Shining Spirit",
-        "Desc": "Grants Tier 2 STR and SPR Inspirit buff when ally is defeated."
+        "Desc": "Grants Tier 2 STR and SPR Inspirit buff for 15 turns when ally is defeated."
     },
     {
         "IDs": {
@@ -1356,7 +1356,7 @@
             "DescID": "0xA4ECBAD4"
         },
         "Name": "Sword Hunting",
-        "Desc": "Power increases each time a foe is defeated. User receives tier 2 STR and SPR inspirit."
+        "Desc": "Power increases each time a foe is defeated. User receives tier 2 STR and SPR inspirit for 15 turns."
     },
     {
         "IDs": {
@@ -1545,7 +1545,7 @@
             "DescID": "0x3DE5EB6E"
         },
         "Name": "Courageous Spirit",
-        "Desc": "Grants Tier 2 STR and SPR Inspirit buff when ally is defeated."
+        "Desc": "Grants Tier 2 STR and SPR Inspirit buff for 15 turns when ally is defeated."
     },
     {
         "IDs": {
@@ -1572,7 +1572,7 @@
             "DescID": "0x9CAA1C85"
         },
         "Name": "Strict",
-        "Desc": "Reduces chance of allies loafing by 10%.\n(Affects skill that increase loafing.)"
+        "Desc": "Reduces chance of allies loafing by 10%."
     },
     {
         "IDs": {
@@ -1590,7 +1590,7 @@
             "DescID": "0xE6B02CD9"
         },
         "Name": "Linked Together",
-        "Desc": "Increases all Stats by 10% if there's adjacent Yo-kai with same skill.\n(Boost is in same category as positive inspirit)\n(Does not stack.)"
+        "Desc": "Increases all Stats by 10% if there's adjacent Yo-kai with same skill.\n(Boost is in same category as positive inspirit)\n(Can stack.)"
     },
     {
         "IDs": {
